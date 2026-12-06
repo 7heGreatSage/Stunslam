@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mcstnslm",
+  "version": "${version}",
+  "name": "mcstnslm",
+  "description": "Legit-paced stun slam mod for Minecraft 1.21.11 Fabric: breaks shields with an axe or spear and follows up with a Density/Breach mace slam based on fall state.",
+  "authors": [
+    "mcstnslm"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mcstnslm.McstnslmClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
